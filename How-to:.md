@@ -2,7 +2,7 @@
 Simply put the HUD mesh of your choice into your avatar's root, move it close to the head, and then parent constraint it. Do not directly parent the Hud to the head, this will make the HUD disappear due to how VRChat hides your head! Then hide the HUD by default and then toggle it on using [IsLocal](https://docs.vrchat.com/docs/animator-parameters#parameters) for only yourself!
 
 # Add it to your world
-This requires knowledge in UDON to proceed. Add in the CombatLinkManager prefab to your world and have your world set the variables on the manager for it to automatically send to the avatar HUDs!
+This requires knowledge in UDON to proceed. Add in the CombatLinkManager prefab to your world and have your world set the variables on the manager for it to automatically send to the avatar HUDs! Make sure to add the ability to toggle it via a button, directed to a variable that controls CombatLink's active state!
 
 # Make a HUD
 Making a HUD requires multiple sets of knowledge.
