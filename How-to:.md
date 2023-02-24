@@ -16,3 +16,5 @@ Making a HUD is not simple as you have to make make them in conjunction with the
 
 # Make a shader
 [Look at the CGINC file for all the functions you can read from. Please use the functions instead of reading the variables directly when you can!](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Shaders/Includes/CombatLink_Shared.cginc)
+
+Do not package the CGINC with your custom HUD shaders, as the CGINC will change as updates come.
