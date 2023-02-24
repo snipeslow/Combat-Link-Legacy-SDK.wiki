@@ -12,7 +12,7 @@ Making a HUD requires multiple sets of knowledge.
 * Knowing how to UV
 * Knowing the shader you use for your HUD
 
-Making a HUD is not simple as you have to make make them in conjunction with their own shader code. You can theoretically using existing shaders from other HUDs, but techniques used to filter what section of a mesh does what will need consulting with the documentation or shader's code.
+Making a HUD is not simple as you have to make make them in conjunction with their own shader code. You can theoretically using existing shaders from other HUDs, but techniques used to filter what section of a mesh does what will need consulting with the shader's documentation or code.
 
 # Make a shader
 [Look at the CGINC file for all the functions you can read from. Please use the functions instead of reading the variables directly when you can!](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Shaders/Includes/CombatLink_Shared.cginc)
