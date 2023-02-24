@@ -1,1 +1,0 @@
-Simply put the HUD mesh of your choice into your avatar's root, move it close to the head, and then parent constraint it. Do not directly parent the Hud to the head, this will make the HUD disappear due to how VRChat hides your head! Then hide the HUD by default and then toggle it on using [IsLocal](https://docs.vrchat.com/docs/animator-parameters#parameters) for only yourself!
