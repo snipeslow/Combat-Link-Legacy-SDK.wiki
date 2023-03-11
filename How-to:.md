@@ -4,6 +4,12 @@ Simply put the HUD mesh of your choice into your avatar's root, move it close to
 # Add it to your world
 This requires knowledge in UDON to proceed. Add in the CombatLinkManager prefab to your world and have your world set the variables on the manager for it to automatically send to the avatar HUDs! Make sure to add the ability to toggle it via a button, directed to a variable that controls CombatLink's active state!
 
+## Implementing
+Have a button that enables CombatLink by setting `CombatLinkManager.Active = true`.
+You may have CombatLink active at the start of a world, but I do reccomend having a button to toggle it off!
+
+All variables that can be set is found [here](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Scripts/CombatLinkManager.cs), so read through it!
+
 # Make a HUD
 Making a HUD requires multiple sets of knowledge.
 
