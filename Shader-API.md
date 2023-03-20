@@ -1,0 +1,1 @@
+Please read the [CGINC file](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Shaders/Includes/CombatLink_Shared.cginc) for what you can get.
