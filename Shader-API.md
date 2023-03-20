@@ -1,1 +1,1 @@
-Please read the [CGINC file](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Shaders/Includes/CombatLink_Shared.cginc) for what you can get.
+Please read the [CGINC file](https://github.com/snipeslow/Combat-Link/blob/main/CombatLink/Shaders/Includes/CombatLink_Shared.cginc) for what you can get. The methods supplied by the CGINC are to be used and the variables should not be read directly to ensure forwards compatibility.
