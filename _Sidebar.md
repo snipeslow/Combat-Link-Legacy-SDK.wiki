@@ -1,4 +1,4 @@
-# [Home](https://github.com/snipeslow/Combat-Link/wiki)
+[Home](https://github.com/snipeslow/Combat-Link/wiki)
 # How to:
 * [Add to your Avatar PVP World](https://github.com/snipeslow/Combat-Link/wiki/Add-to-your-Avatar-PVP-World)
 * [Add to your Avatar](https://github.com/snipeslow/Combat-Link/wiki/Add-to-Your-Avatar)
